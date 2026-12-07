@@ -1,0 +1,22 @@
+{
+  "name": "মোঃ রায়হান হাওলাদার - পোর্টফোলিও",
+  "short_name": "Rayhan Portfolio",
+  "description": "মোঃ রায়হান হাওলাদার এর ব্যক্তিগত পোর্টফোলিও ওয়েব অ্যাপ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "profile.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "profile.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
